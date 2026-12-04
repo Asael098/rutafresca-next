@@ -1,0 +1,27 @@
+# Dependencias y compilación de Next.js
+/node_modules
+/.next
+/out
+/build
+/coverage
+
+# Variables de entorno y credenciales (NUNCA subir al repositorio)
+.env
+.env.*
+!.env.example
+
+# Wallet de Oracle (NUNCA subir al repositorio)
+wallet/
+Wallet_*/
+*.sso
+*.p12
+*.jks
+*.ora
+*.zip
+
+# Logs e IDEs
+npm-debug.log*
+.DS_Store
+.vscode/
+.idea/
+next-env.d.ts
